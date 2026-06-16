@@ -1,0 +1,12 @@
+[
+    {
+        "task_id": 1,
+        "title": "Upskilling",
+        "description": "I am planning to learn python in detailed manner",
+        "priority": "High",
+        "due_date": "2026-11-1",
+        "created_date": "2026-06-16",
+        "completed_date": null,
+        "status": "Pending"
+    }
+]
